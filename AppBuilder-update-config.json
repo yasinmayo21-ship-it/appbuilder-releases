@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.6",
-  "latestVersionCode": 7,
-  "minSupportedVersionCode": 7,
-  "forceUpdate": false,
-  "downloadUrl": "",
-  "releaseNotes": "Improved Gemini model selection with automatic fallback."
+  "latestVersion": "1.8",
+  "latestVersionCode": 9,
+  "minSupportedVersionCode": 9,
+  "forceUpdate": true,
+  "downloadUrl": "https://github.com/yasinmayo21-ship-it/appbuilder-releases/releases/download/v1.8/AppBuilder-AI-prototype.apk",
+  "releaseNotes": "Coding flow fixed. Please update to continue."
 }
